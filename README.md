@@ -8,6 +8,7 @@ Collection of LeetCode questions
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0101-symmetric-tree/) | Easy |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Ut-Krushed/LC-Bank/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -18,8 +19,10 @@ Collection of LeetCode questions
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0101-symmetric-tree/) | Easy |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Ut-Krushed/LC-Bank/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0101-symmetric-tree/) | Easy |
+| [0543-diameter-of-binary-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0543-diameter-of-binary-tree/) | Easy |
 <!---LeetCode Topics End-->
