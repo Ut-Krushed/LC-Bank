@@ -25,4 +25,8 @@ Collection of LeetCode questions
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0101-symmetric-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0543-diameter-of-binary-tree/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/Ut-Krushed/LC-Bank/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 <!---LeetCode Topics End-->
