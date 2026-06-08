@@ -1,46 +1,32 @@
-/**
- * Definition for singly-linked list.
- * public class ListNode {
- *     int val;
- *     ListNode next;
- *     ListNode() {}
- *     ListNode(int val) { this.val = val; }
- *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
- * }
- */
 class Solution {
     public ListNode reverseKGroup(ListNode head, int k) {
-        ListNode dummy = new ListNode(0, head);
-        ListNode groupPrev = dummy;
 
-        while (true) {
-            ListNode kth = getKthNode(groupPrev, k);
-            if (kth == null) break;
+        ListNode curr = head;
+        int count = 0;
 
-            ListNode groupNext = kth.next;
-            // Reverse group
-            ListNode prev = kth.next;
-            ListNode curr = groupPrev.next;
-            while (curr != groupNext) {
-                ListNode temp = curr.next;
-                curr.next = prev;
-                prev = curr;
-                curr = temp;
+        // Check if at least k nodes exist
+        while (curr != null && count < k) {
+            curr = curr.next;
+            count++;
+        }
+
+        // If we have k nodes
+        if (count == k) {
+
+            // Reverse first k nodes
+            ListNode prev = reverseKGroup(curr, k); // recursive call
+            ListNode current = head;
+
+            while (count-- > 0) {
+                ListNode next = current.next;
+                current.next = prev;
+                prev = current;
+                current = next;
             }
 
-            ListNode temp = groupPrev.next;
-            groupPrev.next = kth;
-            groupPrev = temp;
+            head = prev;
         }
 
-        return dummy.next;
-    }
-
-    private ListNode getKthNode(ListNode curr, int k) {
-        while (curr != null && k > 0) {
-            curr = curr.next;
-            k--;
-        }
-        return curr;
+        return head;
     }
 }
