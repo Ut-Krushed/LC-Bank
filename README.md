@@ -47,4 +47,8 @@ Collection of LeetCode questions
 | [1683-invalid-tweets](https://github.com/Ut-Krushed/LC-Bank/tree/main/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/Ut-Krushed/LC-Bank/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 | [1934-confirmation-rate](https://github.com/Ut-Krushed/LC-Bank/tree/main/1934-confirmation-rate/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/Ut-Krushed/LC-Bank/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 <!---LeetCode Topics End-->
