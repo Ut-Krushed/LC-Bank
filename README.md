@@ -51,6 +51,7 @@ Collection of LeetCode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Ut-Krushed/LC-Bank/tree/main/0002-add-two-numbers/) | Medium |
+| [0025-reverse-nodes-in-k-group](https://github.com/Ut-Krushed/LC-Bank/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0141-linked-list-cycle](https://github.com/Ut-Krushed/LC-Bank/tree/main/0141-linked-list-cycle/) | Easy |
 | [0237-delete-node-in-a-linked-list](https://github.com/Ut-Krushed/LC-Bank/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 ## Math
@@ -61,6 +62,7 @@ Collection of LeetCode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Ut-Krushed/LC-Bank/tree/main/0002-add-two-numbers/) | Medium |
+| [0025-reverse-nodes-in-k-group](https://github.com/Ut-Krushed/LC-Bank/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
