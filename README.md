@@ -84,4 +84,16 @@ Collection of LeetCode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0234-palindrome-linked-list](https://github.com/Ut-Krushed/LC-Bank/tree/main/0234-palindrome-linked-list/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3838-weighted-word-mapping](https://github.com/Ut-Krushed/LC-Bank/tree/main/3838-weighted-word-mapping/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3838-weighted-word-mapping](https://github.com/Ut-Krushed/LC-Bank/tree/main/3838-weighted-word-mapping/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3838-weighted-word-mapping](https://github.com/Ut-Krushed/LC-Bank/tree/main/3838-weighted-word-mapping/) | Easy |
 <!---LeetCode Topics End-->
