@@ -93,6 +93,7 @@ Collection of LeetCode questions
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0485-max-consecutive-ones](https://github.com/Ut-Krushed/LC-Bank/tree/main/0485-max-consecutive-ones/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/Ut-Krushed/LC-Bank/tree/main/3838-weighted-word-mapping/) | Easy |
 ## String
 | Problem Name | Difficulty |
