@@ -97,6 +97,7 @@ Collection of LeetCode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Ut-Krushed/LC-Bank/tree/main/0042-trapping-rain-water/) | Hard |
+| [0435-non-overlapping-intervals](https://github.com/Ut-Krushed/LC-Bank/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/Ut-Krushed/LC-Bank/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Ut-Krushed/LC-Bank/tree/main/0485-max-consecutive-ones/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/Ut-Krushed/LC-Bank/tree/main/3838-weighted-word-mapping/) | Easy |
@@ -112,6 +113,7 @@ Collection of LeetCode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Ut-Krushed/LC-Bank/tree/main/0042-trapping-rain-water/) | Hard |
+| [0435-non-overlapping-intervals](https://github.com/Ut-Krushed/LC-Bank/tree/main/0435-non-overlapping-intervals/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -119,9 +121,11 @@ Collection of LeetCode questions
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0435-non-overlapping-intervals](https://github.com/Ut-Krushed/LC-Bank/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/Ut-Krushed/LC-Bank/tree/main/0455-assign-cookies/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0435-non-overlapping-intervals](https://github.com/Ut-Krushed/LC-Bank/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/Ut-Krushed/LC-Bank/tree/main/0455-assign-cookies/) | Easy |
 <!---LeetCode Topics End-->
