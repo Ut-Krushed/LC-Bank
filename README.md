@@ -30,6 +30,7 @@ Collection of LeetCode questions
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/Ut-Krushed/LC-Bank/tree/main/0175-combine-two-tables/) | Easy |
 | [0181-employees-earning-more-than-their-managers](https://github.com/Ut-Krushed/LC-Bank/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
+| [0182-duplicate-emails](https://github.com/Ut-Krushed/LC-Bank/tree/main/0182-duplicate-emails/) | Easy |
 | [0197-rising-temperature](https://github.com/Ut-Krushed/LC-Bank/tree/main/0197-rising-temperature/) | Easy |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Ut-Krushed/LC-Bank/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0577-employee-bonus](https://github.com/Ut-Krushed/LC-Bank/tree/main/0577-employee-bonus/) | Easy |
