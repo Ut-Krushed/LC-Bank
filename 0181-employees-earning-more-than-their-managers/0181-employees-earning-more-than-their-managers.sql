@@ -1,6 +1,6 @@
 # Write your MySQL query statement below
-select e1.name as Employee
+select e2.name as Employee
 from Employee e1
 inner join Employee e2
-on e1.managerId = e2.id
-where (e1.salary>e2.salary)
+on e2.managerId = e1.id
+where (e1.salary<e2.salary)
