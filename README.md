@@ -91,6 +91,7 @@ Collection of LeetCode questions
 | [0141-linked-list-cycle](https://github.com/Ut-Krushed/LC-Bank/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/Ut-Krushed/LC-Bank/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/Ut-Krushed/LC-Bank/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0621-task-scheduler](https://github.com/Ut-Krushed/LC-Bank/tree/main/0621-task-scheduler/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -115,6 +116,7 @@ Collection of LeetCode questions
 | [0435-non-overlapping-intervals](https://github.com/Ut-Krushed/LC-Bank/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/Ut-Krushed/LC-Bank/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Ut-Krushed/LC-Bank/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0621-task-scheduler](https://github.com/Ut-Krushed/LC-Bank/tree/main/0621-task-scheduler/) | Medium |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Ut-Krushed/LC-Bank/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/Ut-Krushed/LC-Bank/tree/main/3838-weighted-word-mapping/) | Easy |
 ## String
@@ -140,10 +142,20 @@ Collection of LeetCode questions
 | [0134-gas-station](https://github.com/Ut-Krushed/LC-Bank/tree/main/0134-gas-station/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/Ut-Krushed/LC-Bank/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/Ut-Krushed/LC-Bank/tree/main/0455-assign-cookies/) | Easy |
+| [0621-task-scheduler](https://github.com/Ut-Krushed/LC-Bank/tree/main/0621-task-scheduler/) | Medium |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Ut-Krushed/LC-Bank/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0435-non-overlapping-intervals](https://github.com/Ut-Krushed/LC-Bank/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/Ut-Krushed/LC-Bank/tree/main/0455-assign-cookies/) | Easy |
+| [0621-task-scheduler](https://github.com/Ut-Krushed/LC-Bank/tree/main/0621-task-scheduler/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0621-task-scheduler](https://github.com/Ut-Krushed/LC-Bank/tree/main/0621-task-scheduler/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0621-task-scheduler](https://github.com/Ut-Krushed/LC-Bank/tree/main/0621-task-scheduler/) | Medium |
 <!---LeetCode Topics End-->
