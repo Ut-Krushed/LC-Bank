@@ -77,6 +77,7 @@ Collection of LeetCode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Ut-Krushed/LC-Bank/tree/main/0002-add-two-numbers/) | Medium |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Ut-Krushed/LC-Bank/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -113,6 +114,7 @@ Collection of LeetCode questions
 | [0435-non-overlapping-intervals](https://github.com/Ut-Krushed/LC-Bank/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/Ut-Krushed/LC-Bank/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Ut-Krushed/LC-Bank/tree/main/0485-max-consecutive-ones/) | Easy |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Ut-Krushed/LC-Bank/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/Ut-Krushed/LC-Bank/tree/main/3838-weighted-word-mapping/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -136,6 +138,7 @@ Collection of LeetCode questions
 | ------- | ------- |
 | [0435-non-overlapping-intervals](https://github.com/Ut-Krushed/LC-Bank/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/Ut-Krushed/LC-Bank/tree/main/0455-assign-cookies/) | Easy |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Ut-Krushed/LC-Bank/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
