@@ -7,7 +7,7 @@ class Solution {
                     even++;
                 }
                 else{
-                    odd++;
+                   odd++;
                 }
             }
                 if(even==position.length  || odd==position.length) return 0;
