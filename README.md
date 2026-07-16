@@ -112,6 +112,7 @@ Collection of LeetCode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Ut-Krushed/LC-Bank/tree/main/0042-trapping-rain-water/) | Hard |
+| [0090-subsets-ii](https://github.com/Ut-Krushed/LC-Bank/tree/main/0090-subsets-ii/) | Medium |
 | [0134-gas-station](https://github.com/Ut-Krushed/LC-Bank/tree/main/0134-gas-station/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/Ut-Krushed/LC-Bank/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/Ut-Krushed/LC-Bank/tree/main/0455-assign-cookies/) | Easy |
@@ -158,4 +159,12 @@ Collection of LeetCode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0621-task-scheduler](https://github.com/Ut-Krushed/LC-Bank/tree/main/0621-task-scheduler/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0090-subsets-ii](https://github.com/Ut-Krushed/LC-Bank/tree/main/0090-subsets-ii/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0090-subsets-ii](https://github.com/Ut-Krushed/LC-Bank/tree/main/0090-subsets-ii/) | Medium |
 <!---LeetCode Topics End-->
