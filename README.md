@@ -111,6 +111,7 @@ Collection of LeetCode questions
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/Ut-Krushed/LC-Bank/tree/main/0039-combination-sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Ut-Krushed/LC-Bank/tree/main/0042-trapping-rain-water/) | Hard |
 | [0090-subsets-ii](https://github.com/Ut-Krushed/LC-Bank/tree/main/0090-subsets-ii/) | Medium |
 | [0134-gas-station](https://github.com/Ut-Krushed/LC-Bank/tree/main/0134-gas-station/) | Medium |
@@ -162,6 +163,7 @@ Collection of LeetCode questions
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/Ut-Krushed/LC-Bank/tree/main/0039-combination-sum/) | Medium |
 | [0090-subsets-ii](https://github.com/Ut-Krushed/LC-Bank/tree/main/0090-subsets-ii/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
