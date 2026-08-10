@@ -11,6 +11,7 @@ class Solution {
         for (int f : freq)
             maxFreq = Math.max(maxFreq, f);
 
+
         int countMax = 0;
 
         for (int f : freq)
