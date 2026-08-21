@@ -106,6 +106,7 @@ Collection of LeetCode questions
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Ut-Krushed/LC-Bank/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Ut-Krushed/LC-Bank/tree/main/0042-trapping-rain-water/) | Hard |
 | [0234-palindrome-linked-list](https://github.com/Ut-Krushed/LC-Bank/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Array
@@ -127,6 +128,7 @@ Collection of LeetCode questions
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Ut-Krushed/LC-Bank/tree/main/0020-valid-parentheses/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/Ut-Krushed/LC-Bank/tree/main/3838-weighted-word-mapping/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -179,4 +181,8 @@ Collection of LeetCode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/Ut-Krushed/LC-Bank/tree/main/0051-n-queens/) | Hard |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Ut-Krushed/LC-Bank/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
