@@ -108,6 +108,7 @@ Collection of LeetCode questions
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Ut-Krushed/LC-Bank/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Ut-Krushed/LC-Bank/tree/main/0042-trapping-rain-water/) | Hard |
+| [0155-min-stack](https://github.com/Ut-Krushed/LC-Bank/tree/main/0155-min-stack/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/Ut-Krushed/LC-Bank/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -185,4 +186,8 @@ Collection of LeetCode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Ut-Krushed/LC-Bank/tree/main/0020-valid-parentheses/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0155-min-stack](https://github.com/Ut-Krushed/LC-Bank/tree/main/0155-min-stack/) | Medium |
 <!---LeetCode Topics End-->
