@@ -1,9 +1,10 @@
 class MinStack {
 
-    Stack<Integer> st = new Stack<>();
-    Stack<Integer> minSt = new Stack<>();
+    Stack<Integer> st ;
+    Stack<Integer> minSt ;
     public MinStack() {
-
+        minSt = new Stack<>();
+        st = new Stack<>();
 
     }
     
