@@ -201,4 +201,8 @@ Collection of LeetCode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Ut-Krushed/LC-Bank/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0543-diameter-of-binary-tree/) | Easy |
 <!---LeetCode Topics End-->
