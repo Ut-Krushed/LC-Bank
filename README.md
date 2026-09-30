@@ -8,6 +8,7 @@ Collection of LeetCode questions
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0101-symmetric-tree/) | Easy |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Ut-Krushed/LC-Bank/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/Ut-Krushed/LC-Bank/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -19,11 +20,13 @@ Collection of LeetCode questions
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0101-symmetric-tree/) | Easy |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Ut-Krushed/LC-Bank/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/Ut-Krushed/LC-Bank/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0101-symmetric-tree/) | Easy |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/Ut-Krushed/LC-Bank/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Database
 | Problem Name | Difficulty |
@@ -190,4 +193,8 @@ Collection of LeetCode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0155-min-stack](https://github.com/Ut-Krushed/LC-Bank/tree/main/0155-min-stack/) | Medium |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/Ut-Krushed/LC-Bank/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 <!---LeetCode Topics End-->
