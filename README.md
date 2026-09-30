@@ -12,6 +12,7 @@ Collection of LeetCode questions
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Ut-Krushed/LC-Bank/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0572-subtree-of-another-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0572-subtree-of-another-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -28,6 +29,7 @@ Collection of LeetCode questions
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Ut-Krushed/LC-Bank/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0572-subtree-of-another-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0572-subtree-of-another-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -36,6 +38,7 @@ Collection of LeetCode questions
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Ut-Krushed/LC-Bank/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0572-subtree-of-another-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0572-subtree-of-another-tree/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -209,4 +212,12 @@ Collection of LeetCode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0543-diameter-of-binary-tree/) | Easy |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0572-subtree-of-another-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0572-subtree-of-another-tree/) | Easy |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0572-subtree-of-another-tree](https://github.com/Ut-Krushed/LC-Bank/tree/main/0572-subtree-of-another-tree/) | Easy |
 <!---LeetCode Topics End-->
