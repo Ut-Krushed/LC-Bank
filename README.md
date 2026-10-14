@@ -91,6 +91,7 @@ Collection of LeetCode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Ut-Krushed/LC-Bank/tree/main/0002-add-two-numbers/) | Medium |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Ut-Krushed/LC-Bank/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Ut-Krushed/LC-Bank/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -122,6 +123,7 @@ Collection of LeetCode questions
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Ut-Krushed/LC-Bank/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Ut-Krushed/LC-Bank/tree/main/0042-trapping-rain-water/) | Hard |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Ut-Krushed/LC-Bank/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/Ut-Krushed/LC-Bank/tree/main/0155-min-stack/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/Ut-Krushed/LC-Bank/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Array
@@ -134,6 +136,7 @@ Collection of LeetCode questions
 | [0051-n-queens](https://github.com/Ut-Krushed/LC-Bank/tree/main/0051-n-queens/) | Hard |
 | [0090-subsets-ii](https://github.com/Ut-Krushed/LC-Bank/tree/main/0090-subsets-ii/) | Medium |
 | [0134-gas-station](https://github.com/Ut-Krushed/LC-Bank/tree/main/0134-gas-station/) | Medium |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Ut-Krushed/LC-Bank/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/Ut-Krushed/LC-Bank/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/Ut-Krushed/LC-Bank/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Ut-Krushed/LC-Bank/tree/main/0485-max-consecutive-ones/) | Easy |
