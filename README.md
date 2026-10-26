@@ -126,6 +126,7 @@ Collection of LeetCode questions
 | [0150-evaluate-reverse-polish-notation](https://github.com/Ut-Krushed/LC-Bank/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/Ut-Krushed/LC-Bank/tree/main/0155-min-stack/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/Ut-Krushed/LC-Bank/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0739-daily-temperatures](https://github.com/Ut-Krushed/LC-Bank/tree/main/0739-daily-temperatures/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -141,6 +142,7 @@ Collection of LeetCode questions
 | [0455-assign-cookies](https://github.com/Ut-Krushed/LC-Bank/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Ut-Krushed/LC-Bank/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0621-task-scheduler](https://github.com/Ut-Krushed/LC-Bank/tree/main/0621-task-scheduler/) | Medium |
+| [0739-daily-temperatures](https://github.com/Ut-Krushed/LC-Bank/tree/main/0739-daily-temperatures/) | Medium |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Ut-Krushed/LC-Bank/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/Ut-Krushed/LC-Bank/tree/main/3838-weighted-word-mapping/) | Easy |
 ## String
@@ -161,6 +163,7 @@ Collection of LeetCode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Ut-Krushed/LC-Bank/tree/main/0042-trapping-rain-water/) | Hard |
+| [0739-daily-temperatures](https://github.com/Ut-Krushed/LC-Bank/tree/main/0739-daily-temperatures/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
